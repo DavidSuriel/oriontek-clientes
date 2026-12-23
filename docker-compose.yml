@@ -1,0 +1,31 @@
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: oriontek
+      POSTGRES_USER: oriontek
+      # Clave solo para desarrollo local.
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-oriontek}
+    volumes:
+      - datos_db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U oriontek -d oriontek"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  api:
+    build: ./backend
+    environment:
+      DB_URL: jdbc:postgresql://db:5432/oriontek
+      DB_USER: oriontek
+      DB_PASSWORD: ${DB_PASSWORD:-oriontek}
+    ports:
+      - "${API_PORT:-8080}:8080"
+    mem_limit: 512m
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  datos_db:
