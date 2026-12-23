@@ -42,6 +42,11 @@ public class ManejadorErrores {
 		return crearProblema(HttpStatus.NOT_FOUND, ex.getMessage());
 	}
 
+	@ExceptionHandler(DireccionNoEncontradaException.class)
+	public ProblemDetail direccionNoEncontrada(DireccionNoEncontradaException ex) {
+		return crearProblema(HttpStatus.NOT_FOUND, ex.getMessage());
+	}
+
 	@ExceptionHandler(CorreoRepetidoException.class)
 	public ProblemDetail correoRepetido(CorreoRepetidoException ex) {
 		return crearProblema(HttpStatus.CONFLICT, ex.getMessage());

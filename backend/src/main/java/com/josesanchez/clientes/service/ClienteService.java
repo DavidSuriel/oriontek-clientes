@@ -11,7 +11,6 @@ import com.josesanchez.clientes.dto.ClienteRequest;
 import com.josesanchez.clientes.dto.ClienteResponse;
 import com.josesanchez.clientes.dto.DireccionResponse;
 import com.josesanchez.clientes.entity.Cliente;
-import com.josesanchez.clientes.entity.Direccion;
 import com.josesanchez.clientes.exception.ClienteNoEncontradoException;
 import com.josesanchez.clientes.exception.CorreoRepetidoException;
 import com.josesanchez.clientes.repository.ClienteRepository;
@@ -107,16 +106,7 @@ public class ClienteService {
 				cliente.getTelefono(),
 				cliente.isActivo(),
 				cliente.getCreadoEn(),
-				cliente.getDirecciones().stream().map(this::aDireccionResponse).toList());
-	}
-
-	private DireccionResponse aDireccionResponse(Direccion direccion) {
-		return new DireccionResponse(
-				direccion.getId(),
-				direccion.getCalle(),
-				direccion.getCiudad(),
-				direccion.getProvincia(),
-				direccion.isPrincipal());
+				cliente.getDirecciones().stream().map(DireccionResponse::desde).toList());
 	}
 
 }
