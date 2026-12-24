@@ -1,0 +1,644 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		048910DECCF602C39F11090D /* DetalleClienteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8EC355A3BBCBC546D479EBB /* DetalleClienteView.swift */; };
+		0BCE78C2FDE5461C7BE4E02A /* OrionTekClientesApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 639A633F178F22DBA854C500 /* OrionTekClientesApp.swift */; };
+		0DC13E0926B7CD70EAFD8329 /* DecodificacionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 396735D09BC4D24A68429A0E /* DecodificacionTests.swift */; };
+		2E3357D1DB6F1D056FC1D1A0 /* ListaClientesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D9597331829C2FD86111231 /* ListaClientesViewModel.swift */; };
+		2ED63AB8C9D8E0A63830FABB /* CampoTextoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A17D21F2CBBB8C71819A6BFA /* CampoTextoView.swift */; };
+		36BAFE6E0F021F0A54AA1C63 /* DatosDireccion.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0F9D631D298DD81DD344113 /* DatosDireccion.swift */; };
+		3A9BB014DF5B3F118AD9143F /* ClienteServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68012A6F4478ED89A3871FBF /* ClienteServiceProtocol.swift */; };
+		4115A8338E411C4389BC756C /* ErrorAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99522D78A3D542295B9C9739 /* ErrorAPI.swift */; };
+		6B50EA3B9F24405EC6F3A785 /* ListaClientesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77F1961D2E8D4E445D78FD0A /* ListaClientesView.swift */; };
+		87CFE0BB53B5FFE0CCDAC0E2 /* FormularioClienteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8310ECBD763545227F0916DD /* FormularioClienteView.swift */; };
+		8CA43980E3E0351863668C12 /* Direccion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B844F550DAC8B9DE388462B /* Direccion.swift */; };
+		90F1702F28C74324F6B51799 /* ErrorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C1FB4E77667539CB25ED6D4 /* ErrorView.swift */; };
+		9131973718F183FE81351084 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BB77381CDCB04E0B0D8B60EC /* Assets.xcassets */; };
+		91D78995F4233DC3AD9929C0 /* ListaClientesViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF017AE5E5EA492CC5EC78D2 /* ListaClientesViewModelTests.swift */; };
+		96FFB28C077D79B69777F731 /* FilaClienteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E85450F9A14BA3D576CB9015 /* FilaClienteView.swift */; };
+		972555AD79F94E55774E0F3B /* ClienteService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 523003A7E9115A3F4DF05793 /* ClienteService.swift */; };
+		9B5B77401FB5A656918FBAD5 /* DireccionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25BAACD31F244BB7C8E1ACFA /* DireccionViewController.swift */; };
+		A57ECE48815C34195F78E54D /* CargandoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36D923AA9BA21D5417620942 /* CargandoView.swift */; };
+		A7511BCFE3F3EBD5812403CB /* FilaDireccionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06B30772CB7681CC9030FD0B /* FilaDireccionView.swift */; };
+		AA13EB0A2364B7471DC02B15 /* DetalleClienteViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B94C36D9C291F11388B44493 /* DetalleClienteViewModel.swift */; };
+		AA71F65BD5F267F06C7D46BC /* DecodificadorAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F62D71A5CCFC9A3DD801A81 /* DecodificadorAPI.swift */; };
+		B07CD9986768186662AD505D /* FormularioDireccionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 929E953676A8051006B65C4B /* FormularioDireccionView.swift */; };
+		B5D8554C5CC0C4089C3C7885 /* PantallasUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54C37CDF9E824BDBAED332C6 /* PantallasUITests.swift */; };
+		B6027ED32170C136BA32EDE3 /* FormularioClienteViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 374CA39F02D65C0F52A01E16 /* FormularioClienteViewModelTests.swift */; };
+		B6832785B0D0B34A9B843FE9 /* EstadoCarga.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADE0CE816EFF3CCC8A7E289E /* EstadoCarga.swift */; };
+		BE218552FBE12A928E27A0C4 /* FormularioDireccionViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FFA644AAF269847D160B2EE /* FormularioDireccionViewModelTests.swift */; };
+		C4911051EA4DB513D045A8DB /* FormularioClienteViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C697CE8EE3183A604B62FA41 /* FormularioClienteViewModel.swift */; };
+		CE17BB7E573A42FF54A92BFA /* FormularioDireccionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3890AE1267B9555EC32C20F5 /* FormularioDireccionViewModel.swift */; };
+		E11F9AB5D54EEDEAA8FF13D9 /* ClienteDetalle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CABFCBB7017C8CD272F7CDE /* ClienteDetalle.swift */; };
+		E49B97AC662F2EB53D88DD5B /* Cliente.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC3E0EEB847C6F6A4462433F /* Cliente.swift */; };
+		FA61766C2418E20545B1BE1B /* DatosCliente.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A1CB7985B2260142A3E0EC4 /* DatosCliente.swift */; };
+		FE4A83C93E0A9AC5FDF7545F /* ClienteServiceFalso.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABF458ABE4A3E3CE006F3DC7 /* ClienteServiceFalso.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		169C261528555B16847AF5D4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 913E9D053F830324D18BDAA6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0DCD84FF83DCA29190C7419C;
+			remoteInfo = OrionTekClientes;
+		};
+		5E1D8FDF26AC6979F0BCC781 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 913E9D053F830324D18BDAA6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0DCD84FF83DCA29190C7419C;
+			remoteInfo = OrionTekClientes;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		06B30772CB7681CC9030FD0B /* FilaDireccionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilaDireccionView.swift; sourceTree = "<group>"; };
+		0C1FB4E77667539CB25ED6D4 /* ErrorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorView.swift; sourceTree = "<group>"; };
+		1A1CB7985B2260142A3E0EC4 /* DatosCliente.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DatosCliente.swift; sourceTree = "<group>"; };
+		25BAACD31F244BB7C8E1ACFA /* DireccionViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DireccionViewController.swift; sourceTree = "<group>"; };
+		36D923AA9BA21D5417620942 /* CargandoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CargandoView.swift; sourceTree = "<group>"; };
+		374CA39F02D65C0F52A01E16 /* FormularioClienteViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormularioClienteViewModelTests.swift; sourceTree = "<group>"; };
+		3890AE1267B9555EC32C20F5 /* FormularioDireccionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormularioDireccionViewModel.swift; sourceTree = "<group>"; };
+		396735D09BC4D24A68429A0E /* DecodificacionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DecodificacionTests.swift; sourceTree = "<group>"; };
+		4DB00A7A1D3A0047B5096F92 /* OrionTekClientesTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = OrionTekClientesTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4FFA644AAF269847D160B2EE /* FormularioDireccionViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormularioDireccionViewModelTests.swift; sourceTree = "<group>"; };
+		523003A7E9115A3F4DF05793 /* ClienteService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClienteService.swift; sourceTree = "<group>"; };
+		54C37CDF9E824BDBAED332C6 /* PantallasUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PantallasUITests.swift; sourceTree = "<group>"; };
+		639A633F178F22DBA854C500 /* OrionTekClientesApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrionTekClientesApp.swift; sourceTree = "<group>"; };
+		68012A6F4478ED89A3871FBF /* ClienteServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClienteServiceProtocol.swift; sourceTree = "<group>"; };
+		77F1961D2E8D4E445D78FD0A /* ListaClientesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListaClientesView.swift; sourceTree = "<group>"; };
+		7B844F550DAC8B9DE388462B /* Direccion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Direccion.swift; sourceTree = "<group>"; };
+		8310ECBD763545227F0916DD /* FormularioClienteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormularioClienteView.swift; sourceTree = "<group>"; };
+		8F62D71A5CCFC9A3DD801A81 /* DecodificadorAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DecodificadorAPI.swift; sourceTree = "<group>"; };
+		929E953676A8051006B65C4B /* FormularioDireccionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormularioDireccionView.swift; sourceTree = "<group>"; };
+		99522D78A3D542295B9C9739 /* ErrorAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorAPI.swift; sourceTree = "<group>"; };
+		9CABFCBB7017C8CD272F7CDE /* ClienteDetalle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClienteDetalle.swift; sourceTree = "<group>"; };
+		9D9597331829C2FD86111231 /* ListaClientesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListaClientesViewModel.swift; sourceTree = "<group>"; };
+		A17D21F2CBBB8C71819A6BFA /* CampoTextoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CampoTextoView.swift; sourceTree = "<group>"; };
+		ABF458ABE4A3E3CE006F3DC7 /* ClienteServiceFalso.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClienteServiceFalso.swift; sourceTree = "<group>"; };
+		ADE0CE816EFF3CCC8A7E289E /* EstadoCarga.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EstadoCarga.swift; sourceTree = "<group>"; };
+		B94C36D9C291F11388B44493 /* DetalleClienteViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetalleClienteViewModel.swift; sourceTree = "<group>"; };
+		BB77381CDCB04E0B0D8B60EC /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C1BC8E321EA2D071BEB7A5C2 /* OrionTekClientesUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = OrionTekClientesUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C697CE8EE3183A604B62FA41 /* FormularioClienteViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormularioClienteViewModel.swift; sourceTree = "<group>"; };
+		CC3E0EEB847C6F6A4462433F /* Cliente.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Cliente.swift; sourceTree = "<group>"; };
+		CDFE575C5680D724074F038E /* OrionTekClientes.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = OrionTekClientes.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E0F9D631D298DD81DD344113 /* DatosDireccion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DatosDireccion.swift; sourceTree = "<group>"; };
+		E85450F9A14BA3D576CB9015 /* FilaClienteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilaClienteView.swift; sourceTree = "<group>"; };
+		E8EC355A3BBCBC546D479EBB /* DetalleClienteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetalleClienteView.swift; sourceTree = "<group>"; };
+		EF017AE5E5EA492CC5EC78D2 /* ListaClientesViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListaClientesViewModelTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0BE31CDBA8E0128A73D069F6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CDFE575C5680D724074F038E /* OrionTekClientes.app */,
+				4DB00A7A1D3A0047B5096F92 /* OrionTekClientesTests.xctest */,
+				C1BC8E321EA2D071BEB7A5C2 /* OrionTekClientesUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		54CF7481096337091CCA410F /* Modelos */ = {
+			isa = PBXGroup;
+			children = (
+				CC3E0EEB847C6F6A4462433F /* Cliente.swift */,
+				9CABFCBB7017C8CD272F7CDE /* ClienteDetalle.swift */,
+				1A1CB7985B2260142A3E0EC4 /* DatosCliente.swift */,
+				E0F9D631D298DD81DD344113 /* DatosDireccion.swift */,
+				7B844F550DAC8B9DE388462B /* Direccion.swift */,
+			);
+			path = Modelos;
+			sourceTree = "<group>";
+		};
+		5DB6C7D582BAC28F3781013B /* Vistas */ = {
+			isa = PBXGroup;
+			children = (
+				A17D21F2CBBB8C71819A6BFA /* CampoTextoView.swift */,
+				36D923AA9BA21D5417620942 /* CargandoView.swift */,
+				E8EC355A3BBCBC546D479EBB /* DetalleClienteView.swift */,
+				25BAACD31F244BB7C8E1ACFA /* DireccionViewController.swift */,
+				0C1FB4E77667539CB25ED6D4 /* ErrorView.swift */,
+				E85450F9A14BA3D576CB9015 /* FilaClienteView.swift */,
+				06B30772CB7681CC9030FD0B /* FilaDireccionView.swift */,
+				8310ECBD763545227F0916DD /* FormularioClienteView.swift */,
+				929E953676A8051006B65C4B /* FormularioDireccionView.swift */,
+				77F1961D2E8D4E445D78FD0A /* ListaClientesView.swift */,
+			);
+			path = Vistas;
+			sourceTree = "<group>";
+		};
+		7275ECF5A58D1779BF0D2277 /* OrionTekClientes */ = {
+			isa = PBXGroup;
+			children = (
+				BB77381CDCB04E0B0D8B60EC /* Assets.xcassets */,
+				639A633F178F22DBA854C500 /* OrionTekClientesApp.swift */,
+				54CF7481096337091CCA410F /* Modelos */,
+				E66D33B09190DB1917840A25 /* Servicios */,
+				F3E6FB84C442A0B1A3C7522B /* ViewModels */,
+				5DB6C7D582BAC28F3781013B /* Vistas */,
+			);
+			path = OrionTekClientes;
+			sourceTree = "<group>";
+		};
+		C594E9F289F4A818113950E0 = {
+			isa = PBXGroup;
+			children = (
+				7275ECF5A58D1779BF0D2277 /* OrionTekClientes */,
+				E74605E1FFE74CE65DD9249D /* OrionTekClientesTests */,
+				D5DA640EE5B3767ECF56A995 /* OrionTekClientesUITests */,
+				0BE31CDBA8E0128A73D069F6 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D5DA640EE5B3767ECF56A995 /* OrionTekClientesUITests */ = {
+			isa = PBXGroup;
+			children = (
+				54C37CDF9E824BDBAED332C6 /* PantallasUITests.swift */,
+			);
+			path = OrionTekClientesUITests;
+			sourceTree = "<group>";
+		};
+		E66D33B09190DB1917840A25 /* Servicios */ = {
+			isa = PBXGroup;
+			children = (
+				523003A7E9115A3F4DF05793 /* ClienteService.swift */,
+				ABF458ABE4A3E3CE006F3DC7 /* ClienteServiceFalso.swift */,
+				68012A6F4478ED89A3871FBF /* ClienteServiceProtocol.swift */,
+				8F62D71A5CCFC9A3DD801A81 /* DecodificadorAPI.swift */,
+				99522D78A3D542295B9C9739 /* ErrorAPI.swift */,
+			);
+			path = Servicios;
+			sourceTree = "<group>";
+		};
+		E74605E1FFE74CE65DD9249D /* OrionTekClientesTests */ = {
+			isa = PBXGroup;
+			children = (
+				396735D09BC4D24A68429A0E /* DecodificacionTests.swift */,
+				374CA39F02D65C0F52A01E16 /* FormularioClienteViewModelTests.swift */,
+				4FFA644AAF269847D160B2EE /* FormularioDireccionViewModelTests.swift */,
+				EF017AE5E5EA492CC5EC78D2 /* ListaClientesViewModelTests.swift */,
+			);
+			path = OrionTekClientesTests;
+			sourceTree = "<group>";
+		};
+		F3E6FB84C442A0B1A3C7522B /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				B94C36D9C291F11388B44493 /* DetalleClienteViewModel.swift */,
+				ADE0CE816EFF3CCC8A7E289E /* EstadoCarga.swift */,
+				C697CE8EE3183A604B62FA41 /* FormularioClienteViewModel.swift */,
+				3890AE1267B9555EC32C20F5 /* FormularioDireccionViewModel.swift */,
+				9D9597331829C2FD86111231 /* ListaClientesViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0DCD84FF83DCA29190C7419C /* OrionTekClientes */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5C60ADE4557E57D84AF90B63 /* Build configuration list for PBXNativeTarget "OrionTekClientes" */;
+			buildPhases = (
+				58C87DD9E0E1BE277620D25F /* Sources */,
+				6F5DC6196F10636E8CA027AF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OrionTekClientes;
+			packageProductDependencies = (
+			);
+			productName = OrionTekClientes;
+			productReference = CDFE575C5680D724074F038E /* OrionTekClientes.app */;
+			productType = "com.apple.product-type.application";
+		};
+		33CECBB151F0428A104292E9 /* OrionTekClientesUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6509C1088E925B9C1CE4A264 /* Build configuration list for PBXNativeTarget "OrionTekClientesUITests" */;
+			buildPhases = (
+				96A09963A3267DC6C875827B /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				13E06E749CFE335C30D4C8A5 /* PBXTargetDependency */,
+			);
+			name = OrionTekClientesUITests;
+			packageProductDependencies = (
+			);
+			productName = OrionTekClientesUITests;
+			productReference = C1BC8E321EA2D071BEB7A5C2 /* OrionTekClientesUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		E2F7208B781252E7D199BCA4 /* OrionTekClientesTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4E714A260BBCE510AA62541B /* Build configuration list for PBXNativeTarget "OrionTekClientesTests" */;
+			buildPhases = (
+				688F30AB726B9C207A86AEE5 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				02176CCD090CC0AC96C5593D /* PBXTargetDependency */,
+			);
+			name = OrionTekClientesTests;
+			packageProductDependencies = (
+			);
+			productName = OrionTekClientesTests;
+			productReference = 4DB00A7A1D3A0047B5096F92 /* OrionTekClientesTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		913E9D053F830324D18BDAA6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					33CECBB151F0428A104292E9 = {
+						TestTargetID = 0DCD84FF83DCA29190C7419C;
+					};
+				};
+			};
+			buildConfigurationList = 915B8A85CE4C427C3E718878 /* Build configuration list for PBXProject "OrionTekClientes" */;
+			developmentRegion = es;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				es,
+			);
+			mainGroup = C594E9F289F4A818113950E0;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 0BE31CDBA8E0128A73D069F6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0DCD84FF83DCA29190C7419C /* OrionTekClientes */,
+				E2F7208B781252E7D199BCA4 /* OrionTekClientesTests */,
+				33CECBB151F0428A104292E9 /* OrionTekClientesUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6F5DC6196F10636E8CA027AF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9131973718F183FE81351084 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		58C87DD9E0E1BE277620D25F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2ED63AB8C9D8E0A63830FABB /* CampoTextoView.swift in Sources */,
+				A57ECE48815C34195F78E54D /* CargandoView.swift in Sources */,
+				E49B97AC662F2EB53D88DD5B /* Cliente.swift in Sources */,
+				E11F9AB5D54EEDEAA8FF13D9 /* ClienteDetalle.swift in Sources */,
+				972555AD79F94E55774E0F3B /* ClienteService.swift in Sources */,
+				FE4A83C93E0A9AC5FDF7545F /* ClienteServiceFalso.swift in Sources */,
+				3A9BB014DF5B3F118AD9143F /* ClienteServiceProtocol.swift in Sources */,
+				FA61766C2418E20545B1BE1B /* DatosCliente.swift in Sources */,
+				36BAFE6E0F021F0A54AA1C63 /* DatosDireccion.swift in Sources */,
+				AA71F65BD5F267F06C7D46BC /* DecodificadorAPI.swift in Sources */,
+				048910DECCF602C39F11090D /* DetalleClienteView.swift in Sources */,
+				AA13EB0A2364B7471DC02B15 /* DetalleClienteViewModel.swift in Sources */,
+				8CA43980E3E0351863668C12 /* Direccion.swift in Sources */,
+				9B5B77401FB5A656918FBAD5 /* DireccionViewController.swift in Sources */,
+				4115A8338E411C4389BC756C /* ErrorAPI.swift in Sources */,
+				90F1702F28C74324F6B51799 /* ErrorView.swift in Sources */,
+				B6832785B0D0B34A9B843FE9 /* EstadoCarga.swift in Sources */,
+				96FFB28C077D79B69777F731 /* FilaClienteView.swift in Sources */,
+				A7511BCFE3F3EBD5812403CB /* FilaDireccionView.swift in Sources */,
+				87CFE0BB53B5FFE0CCDAC0E2 /* FormularioClienteView.swift in Sources */,
+				C4911051EA4DB513D045A8DB /* FormularioClienteViewModel.swift in Sources */,
+				B07CD9986768186662AD505D /* FormularioDireccionView.swift in Sources */,
+				CE17BB7E573A42FF54A92BFA /* FormularioDireccionViewModel.swift in Sources */,
+				6B50EA3B9F24405EC6F3A785 /* ListaClientesView.swift in Sources */,
+				2E3357D1DB6F1D056FC1D1A0 /* ListaClientesViewModel.swift in Sources */,
+				0BCE78C2FDE5461C7BE4E02A /* OrionTekClientesApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		688F30AB726B9C207A86AEE5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0DC13E0926B7CD70EAFD8329 /* DecodificacionTests.swift in Sources */,
+				B6027ED32170C136BA32EDE3 /* FormularioClienteViewModelTests.swift in Sources */,
+				BE218552FBE12A928E27A0C4 /* FormularioDireccionViewModelTests.swift in Sources */,
+				91D78995F4233DC3AD9929C0 /* ListaClientesViewModelTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		96A09963A3267DC6C875827B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B5D8554C5CC0C4089C3C7885 /* PantallasUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		02176CCD090CC0AC96C5593D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0DCD84FF83DCA29190C7419C /* OrionTekClientes */;
+			targetProxy = 169C261528555B16847AF5D4 /* PBXContainerItemProxy */;
+		};
+		13E06E749CFE335C30D4C8A5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0DCD84FF83DCA29190C7419C /* OrionTekClientes */;
+			targetProxy = 5E1D8FDF26AC6979F0BCC781 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		223520704E2A288F9E1B39F9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.josesanchez.OrionTekClientesTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/OrionTekClientes.app/OrionTekClientes";
+			};
+			name = Debug;
+		};
+		3452F7BC26EA50A0ACEA6DF9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "OrionTek Clientes";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.josesanchez.OrionTekClientes;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A08F3D80C67A6D77EA2518BA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AA131183942FC05F567954B5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.josesanchez.OrionTekClientesUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = OrionTekClientes;
+			};
+			name = Release;
+		};
+		B85AE236E469B0AB3F568108 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.josesanchez.OrionTekClientesTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/OrionTekClientes.app/OrionTekClientes";
+			};
+			name = Release;
+		};
+		BBD6CD882FE4BC4345960C2C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.josesanchez.OrionTekClientesUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = OrionTekClientes;
+			};
+			name = Debug;
+		};
+		DBFD63B62758A41301583FAA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "OrionTek Clientes";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.josesanchez.OrionTekClientes;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F0EE20EDB5FACD9E459DD22E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4E714A260BBCE510AA62541B /* Build configuration list for PBXNativeTarget "OrionTekClientesTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				223520704E2A288F9E1B39F9 /* Debug */,
+				B85AE236E469B0AB3F568108 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5C60ADE4557E57D84AF90B63 /* Build configuration list for PBXNativeTarget "OrionTekClientes" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3452F7BC26EA50A0ACEA6DF9 /* Debug */,
+				DBFD63B62758A41301583FAA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6509C1088E925B9C1CE4A264 /* Build configuration list for PBXNativeTarget "OrionTekClientesUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BBD6CD882FE4BC4345960C2C /* Debug */,
+				AA131183942FC05F567954B5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		915B8A85CE4C427C3E718878 /* Build configuration list for PBXProject "OrionTekClientes" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A08F3D80C67A6D77EA2518BA /* Debug */,
+				F0EE20EDB5FACD9E459DD22E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 913E9D053F830324D18BDAA6 /* Project object */;
+}

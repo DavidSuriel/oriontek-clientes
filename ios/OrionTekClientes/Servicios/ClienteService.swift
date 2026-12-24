@@ -86,7 +86,7 @@ final class ClienteService: ClienteServiceProtocol {
         peticion.httpBody = cuerpo
         peticion.setValue("application/json", forHTTPHeaderField: "Content-Type")
         // Render apaga el servidor cuando no se usa y tarda en volver a encenderlo.
-        peticion.timeoutInterval = 90
+        peticion.timeoutInterval = 150
 
         do {
             let (datos, respuesta) = try await URLSession.shared.data(for: peticion)
