@@ -1,0 +1,51 @@
+name: iOS
+
+on:
+  push:
+    paths:
+      - "ios/**"
+      - ".github/workflows/ios.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  compilar-y-probar:
+    runs-on: macos-26
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: ios
+    env:
+      DESTINO: platform=iOS Simulator,name=iPhone 17
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Instalar XcodeGen
+        run: brew install xcodegen
+
+      - name: Generar el proyecto
+        run: xcodegen generate
+
+      # Va antes de los tests para tener el proyecto aunque alguno falle.
+      # El * conserva la carpeta .xcodeproj dentro del artifact.
+      - name: Guardar el .xcodeproj
+        uses: actions/upload-artifact@v7
+        with:
+          name: OrionTekClientes.xcodeproj
+          path: ios/*.xcodeproj
+          if-no-files-found: error
+
+      - name: Compilar
+        run: xcodebuild build-for-testing -project OrionTekClientes.xcodeproj -scheme OrionTekClientes -destination "$DESTINO"
+
+      - name: Correr los tests
+        run: xcodebuild test-without-building -project OrionTekClientes.xcodeproj -scheme OrionTekClientes -destination "$DESTINO" -resultBundlePath Resultados.xcresult
+
+      - name: Guardar el reporte si algo falla
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: Resultados.xcresult
+          path: ios/*.xcresult
+          if-no-files-found: ignore
