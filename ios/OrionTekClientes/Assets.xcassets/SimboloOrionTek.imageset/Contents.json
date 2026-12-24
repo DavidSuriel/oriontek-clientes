@@ -1,0 +1,8 @@
+{
+  "images" : [
+    { "filename" : "SimboloOrionTek.png", "idiom" : "universal", "scale" : "1x" },
+    { "filename" : "SimboloOrionTek@2x.png", "idiom" : "universal", "scale" : "2x" },
+    { "filename" : "SimboloOrionTek@3x.png", "idiom" : "universal", "scale" : "3x" }
+  ],
+  "info" : { "author" : "xcode", "version" : 1 }
+}

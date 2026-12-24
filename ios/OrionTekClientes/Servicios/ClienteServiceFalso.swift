@@ -1,7 +1,7 @@
 import Foundation
 
 final class ClienteServiceFalso: ClienteServiceProtocol {
-    // Permite a las pruebas simular que falla la carga de la lista.
+    // Permite a las pruebas simular que falla la lista, guardar o borrar.
     var error: ErrorAPI?
 
     private var siguienteId = 100
@@ -42,6 +42,7 @@ final class ClienteServiceFalso: ClienteServiceProtocol {
     }
 
     func crearCliente(_ datos: DatosCliente) async throws -> Cliente {
+        if let error { throw error }
         let nuevo = ClienteDetalle(
             id: nuevoId(), nombre: datos.nombre, correo: datos.correo, telefono: datos.telefono,
             activo: datos.activo, creadoEn: Date(), direcciones: [])
@@ -50,6 +51,7 @@ final class ClienteServiceFalso: ClienteServiceProtocol {
     }
 
     func actualizarCliente(id: Int, datos: DatosCliente) async throws -> Cliente {
+        if let error { throw error }
         let i = try posicionCliente(id)
         clientes[i].nombre = datos.nombre
         clientes[i].correo = datos.correo
@@ -59,6 +61,7 @@ final class ClienteServiceFalso: ClienteServiceProtocol {
     }
 
     func borrarCliente(id: Int) async throws {
+        if let error { throw error }
         let i = try posicionCliente(id)
         clientes.remove(at: i)
     }
@@ -70,6 +73,7 @@ final class ClienteServiceFalso: ClienteServiceProtocol {
     }
 
     func crearDireccion(clienteId: Int, datos: DatosDireccion) async throws -> Direccion {
+        if let error { throw error }
         let i = try posicionCliente(clienteId)
         let nueva = Direccion(
             id: nuevoId(), calle: datos.calle, ciudad: datos.ciudad,
@@ -80,6 +84,7 @@ final class ClienteServiceFalso: ClienteServiceProtocol {
     }
 
     func actualizarDireccion(clienteId: Int, id: Int, datos: DatosDireccion) async throws -> Direccion {
+        if let error { throw error }
         let i = try posicionCliente(clienteId)
         let j = try posicionDireccion(id, cliente: i)
         clientes[i].direcciones[j].calle = datos.calle
@@ -90,6 +95,7 @@ final class ClienteServiceFalso: ClienteServiceProtocol {
     }
 
     func borrarDireccion(clienteId: Int, id: Int) async throws {
+        if let error { throw error }
         let i = try posicionCliente(clienteId)
         let j = try posicionDireccion(id, cliente: i)
         clientes[i].direcciones.remove(at: j)

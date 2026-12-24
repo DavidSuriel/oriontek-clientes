@@ -5,6 +5,7 @@ struct CargandoView: View {
 
     var body: some View {
         VStack(spacing: 12) {
+            Image(decorative: "SimboloOrionTek")
             ProgressView()
             if tardaMucho {
                 Text("Conectando con el servidor…")

@@ -4,6 +4,7 @@ struct ListaClientesView: View {
     @State private var viewModel: ListaClientesViewModel
     @State private var clientePorBorrar: Cliente?
     @State private var confirmarBorrado = false
+    @State private var mostrarFormulario = false
 
     private let servicio: ClienteServiceProtocol
 
@@ -19,12 +20,16 @@ struct ListaClientesView: View {
                 .navigationTitle("Clientes")
                 .searchable(text: $viewModel.busqueda, prompt: "Nombre o correo")
                 .toolbar {
-                    // La acción llega con el formulario de cliente.
-                    Button("Agregar cliente", systemImage: "plus") { }
+                    Button("Agregar cliente", systemImage: "plus") {
+                        mostrarFormulario = true
+                    }
                 }
                 .navigationDestination(for: Int.self) { id in
-                    DetalleClienteView(clienteId: id, servicio: servicio)
+                    DetalleClienteView(clienteId: id, servicio: servicio, alCambiar: recargar)
                 }
+        }
+        .sheet(isPresented: $mostrarFormulario) {
+            FormularioClienteView(servicio: servicio, alGuardar: recargar)
         }
         // Al cambiar el texto, SwiftUI cancela la búsqueda anterior y empieza otra.
         .task(id: viewModel.busqueda) {
@@ -35,6 +40,10 @@ struct ListaClientesView: View {
         } message: {
             Text(viewModel.mensajeAlerta)
         }
+    }
+
+    private func recargar() {
+        Task { await viewModel.cargar() }
     }
 
     private var lista: some View {
