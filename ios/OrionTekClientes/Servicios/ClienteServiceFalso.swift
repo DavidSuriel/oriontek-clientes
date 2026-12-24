@@ -1,6 +1,9 @@
 import Foundation
 
 final class ClienteServiceFalso: ClienteServiceProtocol {
+    // Permite a las pruebas simular que falla la carga de la lista.
+    var error: ErrorAPI?
+
     private var siguienteId = 100
 
     private var clientes = [
@@ -25,6 +28,7 @@ final class ClienteServiceFalso: ClienteServiceProtocol {
     // MARK: - Clientes
 
     func listarClientes(buscar: String) async throws -> [Cliente] {
+        if let error { throw error }
         let encontrados = clientes.filter {
             buscar.isEmpty
                 || $0.nombre.localizedCaseInsensitiveContains(buscar)

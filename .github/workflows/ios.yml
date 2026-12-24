@@ -42,6 +42,23 @@ jobs:
       - name: Correr los tests
         run: xcodebuild test-without-building -project OrionTekClientes.xcodeproj -scheme OrionTekClientes -destination "$DESTINO" -resultBundlePath Resultados.xcresult
 
+      # xcresulttool exporta con nombres al azar; el manifest trae el nombre de cada captura.
+      - name: Extraer las capturas
+        run: |
+          xcrun xcresulttool export attachments --path Resultados.xcresult --output-path adjuntos
+          mkdir capturas
+          jq -r '.[].attachments[] | [.exportedFileName, .suggestedHumanReadableName] | @tsv' adjuntos/manifest.json |
+          while IFS=$'\t' read -r archivo nombre; do
+            cp "adjuntos/$archivo" "capturas/${nombre%%_*}.png"
+          done
+
+      - name: Guardar las capturas
+        uses: actions/upload-artifact@v7
+        with:
+          name: capturas
+          path: ios/capturas/*.png
+          if-no-files-found: error
+
       - name: Guardar el reporte si algo falla
         if: failure()
         uses: actions/upload-artifact@v7

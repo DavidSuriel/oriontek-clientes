@@ -14,7 +14,9 @@ struct OrionTekClientesApp: App {
 
     var body: some Scene {
         WindowGroup {
-            InicioView()
+            ListaClientesView(servicio: servicio)
+                // Los textos están en español, así que las fechas también.
+                .environment(\.locale, Locale(identifier: "es_DO"))
         }
     }
 }

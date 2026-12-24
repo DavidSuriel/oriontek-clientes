@@ -22,10 +22,6 @@ targets:
       base:
         INFOPLIST_KEY_CFBundleDisplayName: OrionTek Clientes
         INFOPLIST_KEY_UILaunchScreen_Generation: YES
-    scheme:
-      testTargets:
-        - OrionTekClientesTests
-        - OrionTekClientesUITests
 
   OrionTekClientesTests:
     type: bundle.unit-test
@@ -40,3 +36,16 @@ targets:
     sources: [OrionTekClientesUITests]
     dependencies:
       - target: OrionTekClientes
+
+schemes:
+  OrionTekClientes:
+    build:
+      targets:
+        OrionTekClientes: all
+    test:
+      targets:
+        - OrionTekClientesTests
+        - OrionTekClientesUITests
+      # Las pruebas unitarias también abren la app: así no llaman al servidor real.
+      commandLineArguments:
+        "-usarDatosDePrueba": true
