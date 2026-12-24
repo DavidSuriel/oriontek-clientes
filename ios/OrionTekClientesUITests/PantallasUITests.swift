@@ -9,23 +9,16 @@ final class PantallasUITests: XCTestCase {
 
         let primeraFila = app.cells.firstMatch
         XCTAssertTrue(primeraFila.waitForExistence(timeout: 10))
-        guardarCapturas("lista")
+        guardarCaptura("lista")
 
         primeraFila.tap()
         XCTAssertTrue(app.navigationBars["Ana Pérez"].waitForExistence(timeout: 10))
-        guardarCapturas("detalle")
+        guardarCaptura("detalle")
     }
 
-    private func guardarCapturas(_ pantalla: String) {
-        guardarCaptura("\(pantalla)-claro", apariencia: .light)
-        guardarCaptura("\(pantalla)-oscuro", apariencia: .dark)
-        XCUIDevice.shared.appearance = .light
-    }
-
-    private func guardarCaptura(_ nombre: String, apariencia: XCUIDevice.Appearance) {
-        XCUIDevice.shared.appearance = apariencia
-        // El cambio de apariencia es animado y no hay un elemento que avise cuándo termina.
-        sleep(2)
+    private func guardarCaptura(_ nombre: String) {
+        // Deja terminar la animación al abrir la pantalla.
+        sleep(1)
 
         let imagen = XCUIScreen.main.screenshot().pngRepresentation
         let adjunto = XCTAttachment(data: imagen, uniformTypeIdentifier: "public.png")

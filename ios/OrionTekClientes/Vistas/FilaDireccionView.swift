@@ -10,9 +10,14 @@ struct FilaDireccionView: View {
                 .font(.subheadline)
                 .foregroundStyle(.secondary)
             if direccion.principal {
-                Label("Principal", systemImage: "star.fill")
-                    .font(.caption)
-                    .foregroundStyle(.tint)
+                // Label dentro de una List separa demasiado el icono del texto.
+                HStack(spacing: 4) {
+                    Image(systemName: "star.fill")
+                        .accessibilityHidden(true)
+                    Text("Principal")
+                }
+                .font(.caption)
+                .foregroundStyle(.tint)
             }
         }
     }
