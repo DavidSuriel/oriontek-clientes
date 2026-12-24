@@ -39,6 +39,18 @@ jobs:
       - name: Compilar
         run: xcodebuild build-for-testing -project OrionTekClientes.xcodeproj -scheme OrionTekClientes -destination "$DESTINO"
 
+      # Se comprime aquí porque upload-artifact quita el permiso de ejecución de la app.
+      - name: Comprimir la app para Appetize
+        run: ditto -c -k --keepParent ~/Library/Developer/Xcode/DerivedData/OrionTekClientes-*/Build/Products/Debug-iphonesimulator/OrionTekClientes.app OrionTekClientes.zip
+
+      # Con archive en false se descarga este mismo zip, no un zip dentro de otro.
+      - name: Guardar la app para Appetize
+        uses: actions/upload-artifact@v7
+        with:
+          path: ios/OrionTekClientes.zip
+          archive: false
+          if-no-files-found: error
+
       - name: Correr los tests
         run: xcodebuild test-without-building -project OrionTekClientes.xcodeproj -scheme OrionTekClientes -destination "$DESTINO" -resultBundlePath Resultados.xcresult
 
