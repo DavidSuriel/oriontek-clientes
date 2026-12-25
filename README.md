@@ -7,7 +7,7 @@ Usa una API propia hecha con Spring Boot y PostgreSQL.
 |---|---|---|---|
 | <img src="docs/capturas/lista.png" width="200" alt="Lista de clientes"> | <img src="docs/capturas/detalle.png" width="200" alt="Detalle de un cliente"> | <img src="docs/capturas/formulario-cliente.png" width="200" alt="Formulario de cliente"> | <img src="docs/capturas/formulario-direccion.png" width="200" alt="Formulario de dirección"> |
 
-[Ver el video de la demo](PENDIENTE_VIDEO)
+[Ver el video de la demo](https://drive.google.com/file/d/1182Rv4S9sCiqJrQoJ6Zh4_AeJ_Mm7Y_Y/view?usp=sharing)
 
 ## Correr la app
 
@@ -18,7 +18,7 @@ Probado con Xcode 26. Requiere Xcode 16 o superior.
 3. Elige un simulador de iPhone.
 4. Presiona **Cmd+R**.
 
-La primera carga puede tardar 1 minuto o más, mientras el servidor enciende.
+Antes de correr la app, abre la [API publicada](https://oriontek-clientes.onrender.com/api/clientes) y refréscala hasta que salgan los clientes. El servidor puede tardar 1 minuto o más en encender.
 
 ## API
 
